@@ -666,3 +666,23 @@ The detailed recovery audit is in:
 
 - `experiments/temporal_structure_experiment_a3_human_recovery.md`
 - `experiments/temporal_structure_experiment_a3_representation_measure.md`
+
+
+---
+
+## 24. Matched-history sequence feasibility / 履歴一致系列
+
+The matched-history manipulation has been instantiated in a simple two-context HMM stimulus-design model.
+
+A length-12 C4J/C4N pair was found with:
+
+- equal positive-outcome count;
+- final posterior difference approximately `0.0046`;
+- peak posterior difference approximately `0.00006`;
+- mean posterior difference approximately `0.00027`;
+- total-surprise difference approximately `0.0053`;
+- different terminal candidate history state.
+
+This establishes stimulus-construction feasibility only.
+
+Human calibration remains required because participants may use different priors, hazard assumptions, likelihood models, or heuristics.
