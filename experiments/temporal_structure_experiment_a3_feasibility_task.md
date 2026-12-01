@@ -379,3 +379,26 @@ Build a sequence generator that produces C0–C4 candidate stimulus sequences an
 - event-boundary proxy differences.
 
 Only after this sequence-level audit should a human-facing task prototype be implemented.
+
+
+---
+
+## 19. Sequence-generation status / 系列生成の現状
+
+A concrete length-12 matched-history pair has now been found in a simple two-state Bayesian/HMM stimulus-design model.
+
+Files:
+
+- `experiments/temporal_structure_experiment_a3_sequence_generator.py`
+- `experiments/temporal_structure_experiment_a3_sequence_generator.md`
+
+Current best pair:
+
+- C4J: `0 1 0 0 0 1 0 1 1 1 0 0`
+- C4N: `1 1 1 0 0 0 0 0 1 0 0 1`
+
+The pair has the same positive-outcome count and nearly matched final posterior, peak posterior, mean posterior, total surprise, and maximum surprise, while differing in terminal candidate history state.
+
+This passes the feasibility test for constructing a history-matched manipulation.
+
+The pair remains provisional until human calibration verifies that participant-specific continuous evidence is adequately matched.
