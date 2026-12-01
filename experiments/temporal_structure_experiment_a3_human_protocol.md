@@ -279,3 +279,93 @@ The human-level A3 design is justified because:
 - psychological-time reintegration now specifies confounds that must be controlled.
 
 The next implementation task is a design-specific simulation/power-and-recovery package for the exact human task before confirmatory participant collection.
+
+---
+
+## 17. Design-recovery amendment / 設計回収監査による修正
+
+A design-specific model-recovery audit has now been completed.
+
+Files:
+
+- `experiments/temporal_structure_experiment_a3_human_recovery.py`
+- `experiments/temporal_structure_experiment_a3_human_recovery.md`
+- `experiments/temporal_structure_experiment_a3_representation_measure.md`
+
+### 17.1 Original-design limitation
+
+The original `C0–C3` design plus a block-end categorical schema report was insufficiently identifiable because the candidate history-dependent state remained strongly collinear with the continuous posterior trajectory and its summaries.
+
+The protocol is therefore revised before confirmatory recruitment.
+
+### 17.2 Add matched-history conditions
+
+Add a matched-history pair:
+
+- `C4J`: evidence ordering permits entry into a persistent history-dependent state;
+- `C4N`: closely matched evidence values are reordered so that the same persistent state is not entered.
+
+The goal is to match current/end evidence, overall information exposure, duration, and item count while changing temporal ordering/history.
+
+This is an identifiability manipulation, not evidence that literal hysteresis is the human mechanism.
+
+### 17.3 Independent representation measure
+
+A posterior/confidence report cannot count as independent evidence for `J`.
+
+The human protocol must include a separate representation measure with at least two dimensions:
+
+`R_rep = (R_int, R_sep)`
+
+where:
+
+- `R_int`: integration/generalization performance;
+- `R_sep`: source/event-specific separation performance.
+
+These dimensions are not assumed to be opposites.
+
+### 17.4 Preliminary recovery surface
+
+Under the current synthetic representation model with:
+
+- imposed J effect `0.5`,
+- representation noise SD `0.8`,
+- missingness `5%`,
+
+20-replication support rates were:
+
+- N=24: `0.70`
+- N=40: `1.00`
+- N=60: `1.00`
+- N=80: `1.00`
+- N=100: `1.00`
+
+At N=60, the effect-size recovery surface was:
+
+- J effect 0.0: `0.00`
+- J effect 0.2: `0.50`
+- J effect 0.3: `0.75`
+- J effect 0.5: `1.00`
+- J effect 0.7: `1.00`
+
+An extended Null check at N=60 used 50 replications and produced support rate `0.00` under the current synthetic assumptions.
+
+These are feasibility/recovery results, not final human-study power estimates.
+
+### 17.5 Sample-size consequence
+
+No final confirmatory N is fixed.
+
+The final N must be computed only after a feasibility pilot estimates the empirical reliability/noise of:
+
+- `R_int`,
+- `R_sep`,
+- posterior/confidence reports,
+- temporal-order memory,
+- retrospective duration.
+
+The synthetic N surface must not be cited as a real-human power guarantee.
+
+### 17.6 Current gate
+
+The project is authorized to proceed to **feasibility-stage task construction and reliability measurement**, but not yet to confirmatory recruitment or empirical claims about `J`.
