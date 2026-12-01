@@ -642,3 +642,27 @@ Files:
 - `experiments/temporal_structure_experiment_a3_identifiability.md`
 
 The human-level A3 design is now specified in `experiments/temporal_structure_experiment_a3_human_protocol.md`. The next implementation gate is design-specific recovery/power simulation before confirmatory participant collection.
+
+---
+
+## 23. Human A3 design-recovery gate / 人間A3設計回収
+
+The design-specific recovery stage identified an important limitation in the original human A3 architecture.
+
+The original `C0–C3` conditions and a block-end categorical schema report leave the candidate `J` state too strongly collinear with continuous posterior history.
+
+The revised design therefore adds:
+
+- a matched-history pair `C4J/C4N`;
+- an independent representation vector `R_rep = (R_int, R_sep)`;
+- held-out model comparison after continuous posterior, event-boundary, boredom, engagement, and time-attention predictors;
+- final sample-size determination only after pilot reliability is known.
+
+Current status:
+
+`Human A3 = feasibility-stage task construction authorized; confirmatory recruitment not yet authorized.`
+
+The detailed recovery audit is in:
+
+- `experiments/temporal_structure_experiment_a3_human_recovery.md`
+- `experiments/temporal_structure_experiment_a3_representation_measure.md`
