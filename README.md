@@ -104,6 +104,9 @@ the mechanism by which an observer becomes a subject through a self-referential 
 - `experiments/temporal_structure_experiment_a3_human_recovery.py` — design-specific model-recovery and preliminary N/effect/noise surfaces
 - `experiments/temporal_structure_experiment_a3_human_recovery.md` — recovery results, matched-history correction, and sample-size boundary
 - `experiments/temporal_structure_experiment_a3_representation_measure.md` — independent integration/separation representation measurement specification
+- `experiments/temporal_structure_experiment_a3_feasibility_task.md` — concrete probabilistic context-learning task architecture
+- `experiments/temporal_structure_experiment_a3_sequence_generator.py` — enumerative matched-history evidence-sequence generator
+- `experiments/temporal_structure_experiment_a3_sequence_generator.md` — C4J/C4N matching audit and candidate sequences
 
 ### Planned v0.2 bridge candidates
 The following bridge documents are planned or under discussion.  
