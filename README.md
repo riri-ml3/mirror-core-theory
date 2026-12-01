@@ -101,6 +101,9 @@ the mechanism by which an observer becomes a subject through a self-referential 
 - `experiments/temporal_structure_experiment_a3_identifiability.py` — synthetic Null-vs-True-J identifiability simulation
 - `experiments/temporal_structure_experiment_a3_identifiability.md` — held-out A3 identifiability result, false-support check, and sensitivity limits
 - `experiments/temporal_structure_experiment_a3_human_protocol.md` — human-level A3 design separating continuous inference, representational reorganization, and psychological-time confounds
+- `experiments/temporal_structure_experiment_a3_human_recovery.py` — design-specific model-recovery and preliminary N/effect/noise surfaces
+- `experiments/temporal_structure_experiment_a3_human_recovery.md` — recovery results, matched-history correction, and sample-size boundary
+- `experiments/temporal_structure_experiment_a3_representation_measure.md` — independent integration/separation representation measurement specification
 
 ### Planned v0.2 bridge candidates
 The following bridge documents are planned or under discussion.  
