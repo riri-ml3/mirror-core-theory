@@ -4,13 +4,13 @@
 > **English (Public Notice / Scope)**
 > - This repository is a **research draft**. Statements may be revised in later versions.
 > - **Baseline snapshot:** see **Release `v0.1`** (recommended for citation).
-> - Scope: *Mirror Core Theory* (subjectivation jump / self-reflective meaning inversion) + bridge skeletons.
+> - Scope: *Mirror Core Theory* (subjectivation jump / self-reflective meaning inversion) and Bridge documents at different stages of development.
 > - Not a claim of empirical proof; this is a **conceptual + formalization** work-in-progress.
 
 > **日本語（公開向け注意 / 範囲）**
 > - 本リポジトリは **研究ドラフト**です。記述は将来のバージョンで更新・修正される可能性があります。
 > - **基準点（Baseline）:** 引用する場合は **Release `v0.1`** を参照してください。
-> - 範囲：ミラー理論核（主体化ジャンプ／意味の自己反転認識）＋ Bridge（接続）スケルトン。
+> - 範囲：ミラー理論核（主体化ジャンプ／意味の自己反転認識）と、整備段階の異なる Bridge 文書。
 > - 実証済み結論の断定ではなく、**概念整理＋定式化**の進行中成果です。
 
 ### English
@@ -66,13 +66,13 @@ the mechanism by which an observer becomes a subject through a self-referential 
 ### English
 - `v0.1` is the fixed baseline snapshot.
 - `main` is treated as a working branch toward v0.2.
-- Bridge documents may be added or expanded in later versions.
+- [U-Foundation](bridges/bridge_mirror_x_u_foundation.md) is a v0.2 draft. The four Bridge documents listed in the [v0.1 release](https://github.com/riri-ml3/mirror-core-theory/releases/tag/v0.1) remain skeletons.
 - Planned bridge documents are listed separately from currently existing files.
 
 ### 日本語
 - `v0.1` は固定された基準スナップショットである。
 - `main` は v0.2 に向けた作業ブランチとして扱う。
-- Bridge文書は、後続バージョンで追加・拡張される可能性がある。
+- [U-Foundation](bridges/bridge_mirror_x_u_foundation.md) は v0.2 のドラフトである。[v0.1 リリース](https://github.com/riri-ml3/mirror-core-theory/releases/tag/v0.1)に記載の四つの Bridge はスケルトンの段階である。
 - 追加予定のBridge文書は、現在存在するファイルとは分けて記載する。
 
 ## Files
@@ -90,7 +90,7 @@ the mechanism by which an observer becomes a subject through a self-referential 
 
 ### Planned v0.2 bridge candidates
 The following bridge documents are planned or under discussion.  
-They are not part of the v0.1 baseline unless explicitly added in a later commit or release.
+They are outside the fixed `v0.1` baseline and may be included in a future release.
 
 - `bridges/bridge_mirror_x_ai_cognitive_foundation.md`
 - `bridges/bridge_mirror_x_relationship_recognition.md`
@@ -98,8 +98,8 @@ They are not part of the v0.1 baseline unless explicitly added in a later commit
 - `bridges/bridge_mirror_x_local_entropy_maintenance.md`
 
 ### 日本語補足
-以下の v0.2 Bridge 候補は、現在の研究整理に基づく追加予定であり、v0.1時点の固定内容ではない。  
-追加される場合は、Coreの原始概念を上書きせず、Bridge拡張として扱う。
+ここに挙げる Bridge 候補は、固定された `v0.1` の範囲外であり、今後のリリースに含める可能性がある。
+追加する場合は、Core の原始概念を保ったまま Bridge として拡張する。
 
 ## Recommended reading order
 
